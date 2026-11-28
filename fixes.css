@@ -14,3 +14,9 @@ html, body { overflow-x: clip; }
 /* Profile photo framing: keep the face in view (photo updated 2026-11-28) */
 .hero-person img{object-position:50% 5% !important}
 .ai-avatar-core img{object-position:34% 20% !important;transform:scale(2.6);transform-origin:34% 20%}
+
+/* Cinematic hero background: blurred, darkened photo with slow Ken Burns zoom */
+#home.hero{isolation:isolate;overflow:hidden}
+#home.hero::before{content:"";position:absolute;inset:-6%;z-index:-1;background:linear-gradient(90deg,rgba(6,12,22,.96) 0%,rgba(6,12,22,.82) 40%,rgba(6,12,22,.55) 100%),url(assets/uni.jpeg) 60% 12%/cover no-repeat;filter:blur(3px) saturate(1.1);animation:heroKenBurns 28s ease-in-out infinite alternate;pointer-events:none}
+@keyframes heroKenBurns{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(-2%,-2%,0)}}
+@media (prefers-reduced-motion:reduce){#home.hero::before{animation:none}}
