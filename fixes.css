@@ -10,3 +10,7 @@ html, body { overflow-x: clip; }
   .about-ai-panel { max-width: 100%; transform: none !important; }
   .skills-bento { padding-inline: 18px; }
 }
+
+/* Profile photo framing: keep the face in view (photo updated 2026-11-28) */
+.hero-person img{object-position:50% 5% !important}
+.ai-avatar-core img{object-position:34% 20% !important;transform:scale(2.6);transform-origin:34% 20%}
