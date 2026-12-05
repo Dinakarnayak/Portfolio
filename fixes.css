@@ -96,7 +96,8 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion:reduce){.js-anim .anim-up,.js-anim .anim-line{opacity:1;transform:none;transition:none}.approach h2 em,.faq h2 em,.start-panel::before{animation:none}}
 
 /* Page-style transition when jumping between sections from the menu */
-.section-wipe{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#f1f0ec;transform:translateY(100%);pointer-events:none}
+.section-wipe{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#f1f0ec;transform:translateY(100%);pointer-events:none;visibility:hidden}
+.section-wipe.cover,.section-wipe.leave{visibility:visible}
 .section-wipe span{font:700 clamp(34px,7vw,72px)/1 var(--sans);letter-spacing:.12em;color:#0c0c0c;opacity:0;transform:translateY(18px);transition:opacity .45s ease .15s,transform .45s ease .15s}
 .section-wipe.cover{transform:none;transition:transform .55s cubic-bezier(.7,0,.2,1)}
 .section-wipe.cover span{opacity:1;transform:none}
