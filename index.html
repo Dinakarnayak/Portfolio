@@ -47,7 +47,7 @@
 .certification-education-grid article{min-height:330px}
 @media(max-width:900px){.certification-education-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.certification-education-grid{grid-template-columns:1fr}}
-</style><link rel="stylesheet" href="fixes.css?v=20261128-img2"></head>
+</style><link rel="stylesheet" href="fixes.css?v=20261205-wipe"></head>
 <body><div id="cinematic-loader"><div class="loader-mark">DN<span>•</span></div><div class="loader-line"><i></i></div><small>INITIALISING PORTFOLIO</small></div><script>(function(){var l=document.getElementById("cinematic-loader");if(!l)return;var seen=false;try{seen=sessionStorage.getItem("dn-loader")==="1";sessionStorage.setItem("dn-loader","1")}catch(e){}function hide(){l.classList.add("loader-done");l.style.opacity="0";l.style.visibility="hidden";l.style.pointerEvents="none"}if(seen){l.style.display="none";return}window.setTimeout(hide,900)})();</script><div class="scroll-progress"></div><div class="ambient-noise"></div>
 <div class="page">
 <header><a class="logo" href="#home" aria-label="Dinakar Nayak home">DN<span>•</span></a><nav id="nav-links" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#github">GitHub</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav><a class="insta" href="https://github.com/Dinakarnayak" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">↗</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false"><span aria-hidden="true">☼</span></button><button class="menu" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">☰</button></header>
@@ -156,6 +156,40 @@
 <div class="build-marquee" aria-hidden="true"><span>AI · ML · AGENTS · NLP · SOFTWARE · RESEARCH · UX · DEPLOYMENT · </span><span>AI · ML · AGENTS · NLP · SOFTWARE · RESEARCH · UX · DEPLOYMENT · </span></div>
 </section>
 
+<section class="approach" id="approach" aria-labelledby="approach-title">
+<div class="section-label">WHAT I DO</div>
+<div class="approach-head"><h2 id="approach-title">AI that is <em>useful,</em><br>not just clever.</h2>
+<blockquote>I build systems people can trust: tested, explainable and ready to run, from first prototype to working product.</blockquote></div>
+<div class="approach-values">
+<article><span>01</span><h3>Agentic AI &amp; LLMs</h3><p>Agents that turn issues into tested patches, RAG pipelines and LLM tools with guardrails, evaluation and observability built in.</p></article>
+<article><span>02</span><h3>Computer Vision</h3><p>Detection and segmentation models, from energy-aware YOLO pipelines to flood mapping from satellite imagery.</p></article>
+<article><span>03</span><h3>Healthcare AI</h3><p>Published research on cancer prediction from DNA data and multimodal chest X-ray models that know when they are unsure.</p></article>
+</div>
+<div class="approach-services">
+<span class="section-label">HOW I CAN HELP</span>
+<ol>
+<li><a href="https://github.com/Dinakarnayak/autonomous-ai-coding-agent" target="_blank" rel="noopener noreferrer"><span>01</span><b>AI agents &amp; LLM applications</b><i>Agents that do real work, with a human approving every step.</i><em>→</em></a></li>
+<li><a href="https://github.com/Dinakarnayak/green-ai-people-detector" target="_blank" rel="noopener noreferrer"><span>02</span><b>Computer vision models</b><i>Seeing what matters, at the lowest energy cost.</i><em>→</em></a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-032-43784-6_18" target="_blank" rel="noopener noreferrer"><span>03</span><b>Healthcare &amp; research AI</b><i>Published research, built to be checked and trusted.</i><em>→</em></a></li>
+<li><a href="https://github.com/Dinakarnayak/ai-security-guardrails-starter" target="_blank" rel="noopener noreferrer"><span>04</span><b>AI safety, guardrails &amp; evaluation</b><i>Clear limits, measured behaviour, no surprises.</i><em>→</em></a></li>
+<li><a href="https://github.com/Dinakarnayak/bridgefood" target="_blank" rel="noopener noreferrer"><span>05</span><b>Full-stack apps &amp; APIs</b><i>From idea to a working product people can use.</i><em>→</em></a></li>
+</ol></div>
+<div class="approach-impact">
+<div class="approach-impact-title"><span class="section-label">THE IMPACT</span><h3>What the work <em>changes.</em></h3></div>
+<div class="approach-impact-grid">
+<div><b>Research → product</b><p>Ideas from papers turned into working prototypes with clear evaluation.</p></div>
+<div><b>Reliability first</b><p>Tests, sandboxes and traces so AI behaviour can be checked, not just hoped for.</p></div>
+<div><b>Explainable results</b><p>SHAP, uncertainty estimates and plain-language reporting so people can act on outputs.</p></div>
+<div><b>Built to grow</b><p>FastAPI, Docker and clean APIs so prototypes can scale into real systems.</p></div>
+</div></div>
+<div class="approach-stats">
+<div><b>1</b><span>SPRINGER PUBLICATION</span></div>
+<div><b>20+</b><span>PROJECTS BUILT</span></div>
+<div><b>95.55%</b><span>EEG MODEL ACCURACY</span></div>
+<div><b>2021</b><span>BUILDING SINCE</span></div>
+</div>
+<div class="approach-cta"><p>Have a role or project in mind?</p><a class="button" href="#contact">GET IN TOUCH ↗</a></div>
+</section>
 <section class="work" id="work" data-section-alias="projects">
 <div class="section-label">02 / SELECTED WORK</div>
 <div class="work-heading"><h2>Things I've<br><em>built.</em></h2><p>Selected projects across AI, machine learning, NLP and software engineering.</p></div>
@@ -394,8 +428,21 @@ window.selectCertificate = function(key) {
   </div>
 </section>
 <section class="github-feature" id="github"><div class="section-label">08 / GITHUB ACTIVITY</div><div class="github-feature-grid"><div><h2>Open source is<br><em>where ideas travel.</em></h2><p>My GitHub is home to experiments in AI agents, observability, machine learning, NLP, and full-stack development. Start with the newest work, or browse the full repository archive.</p><div class="github-actions"><a class="button" href="https://github.com/Dinakarnayak" target="_blank" rel="noopener noreferrer">EXPLORE GITHUB ↗</a><a class="github-outline" href="https://github.com/Dinakarnayak?tab=repositories" target="_blank" rel="noopener noreferrer">ALL REPOSITORIES ↗</a></div></div><div class="github-repos"><a href="https://github.com/Dinakarnayak/autonomous-ai-coding-agent" target="_blank" rel="noopener noreferrer"><span>01</span><div><b>autonomous-ai-coding-agent</b><small>Human-reviewed AI coding agent</small></div><strong>↗</strong></a><a href="https://github.com/Dinakarnayak/tracelens-agent-observability" target="_blank" rel="noopener noreferrer"><span>02</span><div><b>tracelens-agent-observability</b><small>Tracing & evaluation for agent systems</small></div><strong>↗</strong></a><a href="https://github.com/Dinakarnayak/Generative-AI-for-Fraud" target="_blank" rel="noopener noreferrer"><span>03</span><div><b>Generative-AI-for-Fraud</b><small>Generative models for fraud detection</small></div><strong>↗</strong></a><p class="github-note">New projects added <b>September 2026</b></p></div></div></section>
+<section class="faq" id="faq" aria-labelledby="faq-title">
+<div class="section-label">FREQUENTLY ASKED QUESTIONS</div>
+<h2 id="faq-title"><em>Good to know.</em></h2>
+<div class="faq-list">
+<details><summary>What kind of roles are you looking for?<span aria-hidden="true">+</span></summary><p>AI/ML engineering internships and placements in the UK, especially in agentic AI, LLM applications, computer vision and applied machine learning.</p></details>
+<details><summary>Where are you based?<span aria-hidden="true">+</span></summary><p>Leicester, UK. I'm open to on-site, hybrid and remote work.</p></details>
+<details><summary>What are you studying?<span aria-hidden="true">+</span></summary><p>An MSc in Artificial Intelligence with Industry at the University of Leicester (2026–2028), after a B.Tech in Computer Science &amp; Engineering (AI &amp; ML).</p></details>
+<details><summary>Have you published research?<span aria-hidden="true">+</span></summary><p>Yes. I'm first author of GenomeGuard, a cancer-prediction paper published by Springer Nature in the ICAIH 2025 proceedings (CCIS vol. 2991).</p></details>
+<details><summary>Can I see your code?<span aria-hidden="true">+</span></summary><p>Most of my projects are public on GitHub, with READMEs explaining how to run and evaluate them.</p></details>
+<details><summary>What's the best way to reach you?<span aria-hidden="true">+</span></summary><p>Email is quickest: dinakarnayak4248@gmail.com. You can also message me on LinkedIn.</p></details>
+</div>
+<div class="start-panel"><small>NOT SURE WHERE TO START?</small><p>No pressure. A short conversation is enough to see if I can help with your team or project.</p><a href="mailto:dinakarnayak4248@gmail.com?subject=Hello%20Dinakar">SAY HELLO →</a></div>
+</section>
 <section class="next" id="contact">
-<div class="section-label">09 / CONTACT</div><div class="contact-grid"><div><h2>Let's <em>build.</em></h2><p>Let’s make something useful and thoughtful.</p><p>Open to conversations about AI/ML, software engineering, collaboration, and new opportunities.</p><p>AI/ML · Software Engineering · Research · Collaboration</p><a class="button dark" href="mailto:dinakarnayak4248@gmail.com">EMAIL · dinakarnayak4248@gmail.com ↗</a><div class="social-links"><a href="https://github.com/Dinakarnayak" target="_blank" rel="noopener noreferrer">GITHUB ↗<small>See what I’m building</small></a><a href="https://www.linkedin.com/in/dinakar-nayak-n-125762232/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗<small>Let’s connect professionally</small></a></div></div><div class="contact-terminal"><div class="terminal-top"><span>● ● ●</span><b>CONTACT_TERMINAL</b><small>ONLINE</small></div><form id="contactForm"><div class="form-row"><label>// SENDER<input required name="name" placeholder="Your name"></label><label>// CHANNEL<input required type="email" name="email" placeholder="your@email.com"></label></div><label>// PAYLOAD<textarea required name="message" rows="5" placeholder="Tell me about the project..."></textarea></label><button type="submit">EXECUTE DISPATCH ↗</button></form><div class="form-success" hidden><strong>PACKET DELIVERED ✓</strong><span>Opening your mail client...</span></div></div></div><div class="next-stats"><div><b>15+</b><span>PROJECTS</span></div><div><b>8.31/10</b><span>B.TECH CGPA</span></div><div><b>2028</b><span>EXPECTED MSc COMPLETION</span></div></div>
+<div class="section-label">09 / CONTACT</div><div class="contact-grid"><div><h2>Let's <em>build.</em></h2><p>Let’s make something useful and thoughtful.</p><p>Open to conversations about AI/ML, software engineering, collaboration, and new opportunities.</p><p>AI/ML · Software Engineering · Research · Collaboration</p><a class="button dark" href="mailto:dinakarnayak4248@gmail.com">EMAIL · dinakarnayak4248@gmail.com ↗</a><div class="social-links"><a href="https://github.com/Dinakarnayak" target="_blank" rel="noopener noreferrer">GITHUB ↗<small>See what I’m building</small></a><a href="https://www.linkedin.com/in/dinakar-nayak-n-125762232/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗<small>Let’s connect professionally</small></a></div></div><div class="contact-terminal"><div class="terminal-top"><span>● ● ●</span><b>CONTACT_TERMINAL</b><small>ONLINE</small></div><form id="contactForm"><div class="form-row"><label>// SENDER<input required name="name" placeholder="Your name"></label><label>// CHANNEL<input required type="email" name="email" placeholder="your@email.com"></label></div><label>// PAYLOAD<textarea required name="message" rows="5" placeholder="Tell me about the project..."></textarea></label><button type="submit">EXECUTE DISPATCH ↗</button></form><div class="form-success" hidden><strong>PACKET DELIVERED ✓</strong><span>Opening your mail client...</span></div></div></div><div class="next-stats"><div><b>20+</b><span>PROJECTS</span></div><div><b>8.31/10</b><span>B.TECH CGPA</span></div><div><b>2028</b><span>EXPECTED MSc COMPLETION</span></div></div>
 </section>
 <div class="project-modal" id="project-modal" hidden aria-hidden="true"><div class="project-modal-backdrop" data-modal-close></div><div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="project-modal-title"><button class="project-modal-close" type="button" data-modal-close aria-label="Close project preview">×</button><span class="project-modal-kicker">PROJECT PREVIEW</span><h3 id="project-modal-title">Project</h3><p id="project-modal-copy"></p><div class="project-modal-meta"><span id="project-modal-type">AI / ML</span><span>INTERACTIVE CASE VIEW</span></div><div class="project-modal-actions"><a id="project-modal-link" class="button" href="#" target="_blank" rel="noopener noreferrer">VIEW PROJECT ↗</a><button class="button ghost" type="button" data-modal-close>BACK TO PORTFOLIO</button></div></div></div><div class="command-hint">PRESS <b>⌘ K</b> / <b>CTRL K</b> FOR QUICK NAVIGATION</div><div class="command-palette" aria-hidden="true"><div class="command-box"><input id="commandInput" placeholder="Jump to section or action..." autocomplete="off"><div class="command-items"><button data-go="#about">About</button><button data-go="#skills">Skills</button><button data-go="#work">Work</button><button data-go="#experience">Experience</button><button data-go="#certifications">Certifications</button><button data-go="#achievements">Achievements</button><button data-go="#contact">Contact</button><button data-go="https://github.com/Dinakarnayak">GitHub ↗</button></div></div></div><footer><b>Dinakar Nayak Narasimha Murthy</b><span>AI/ML ENGINEER · SOFTWARE DEVELOPER</span><a href="#home">TOP ↑</a></footer>
 </div><script>
@@ -601,5 +648,21 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden)close();}
   };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
-</script></body></html>
+</script><div class="wordmark" aria-hidden="true">DINAKAR</div>
+<script>(function(){if(!("IntersectionObserver" in window))return;var R=matchMedia("(prefers-reduced-motion: reduce)").matches;document.documentElement.classList.add("js-anim");
+function tag(sel,step){document.querySelectorAll(sel).forEach(function(el,i){el.classList.add("anim-up");el.style.setProperty("--d",(step?(i%6)*step:0)+"s")})}
+tag(".approach-head>*",.12);tag(".approach-values article",.12);tag(".approach-services li",.08);tag(".approach-impact-title",0);tag(".approach-impact-grid>div",.1);tag(".approach-stats>div",.1);tag(".approach-cta",0);tag(".faq h2",0);tag(".faq details",.07);tag(".start-panel",0);tag(".wordmark",0);
+document.querySelectorAll(".approach-stats,.faq-list").forEach(function(el){el.classList.add("anim-line")});
+function count(b){var t=b.textContent.trim(),m=t.match(/^([0-9]+(?:\.[0-9]+)?)(.*)$/);if(!m||R)return;var end=parseFloat(m[1]),dec=(m[1].split(".")[1]||"").length,suf=m[2],s=null,yr=end>1900;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1400,1),e=1-Math.pow(1-p,3),v=yr?Math.round(end-40+40*e):end*e;b.textContent=(yr?v:v.toFixed(dec))+suf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add("in");if(el.matches(".approach-stats>div")){var b=el.querySelector("b");if(b)count(b)}io.unobserve(el)})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".anim-up,.anim-line").forEach(function(el){io.observe(el)});
+setTimeout(function(){document.querySelectorAll(".anim-up:not(.in),.anim-line:not(.in)").forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add("in")})},3000)})();</script>
+<div class="section-wipe" aria-hidden="true"><span></span></div>
+<script>(function(){var w=document.querySelector(".section-wipe");if(!w||matchMedia("(prefers-reduced-motion: reduce)").matches)return;var label=w.querySelector("span"),busy=false;
+document.addEventListener("click",function(e){var a=e.target.closest('#nav-links a[href^="#"], header .logo');if(!a||busy||e.metaKey||e.ctrlKey)return;var id=a.getAttribute("href");if(id.length<2)return;var t=document.querySelector(id);if(!t)return;
+var word=(a.textContent||"").replace(/[↗↑→]/g,"").trim();if(!word||word.length>24||id==="#home")word=id==="#home"?"HOME":id.slice(1);e.preventDefault();busy=true;label.textContent=word.toUpperCase();
+w.className="section-wipe";void w.offsetWidth;w.classList.add("cover");
+setTimeout(function(){document.documentElement.style.scrollBehavior="auto";t.scrollIntoView({block:"start",behavior:"instant"});history.replaceState(null,"",id);
+w.classList.add("leave");setTimeout(function(){w.className="section-wipe";document.documentElement.style.scrollBehavior="";busy=false},800)},1000)},true)})();</script>
+</body></html>
 
