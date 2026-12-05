@@ -17,7 +17,7 @@ html, body { overflow-x: clip; }
 
 /* Cinematic hero background: blurred, darkened photo with slow Ken Burns zoom */
 #home.hero{isolation:isolate;overflow:hidden}
-#home.hero::before{content:"";position:absolute;inset:-6%;z-index:-1;background:linear-gradient(90deg,rgba(6,12,22,.96) 0%,rgba(6,12,22,.82) 40%,rgba(6,12,22,.55) 100%),url(assets/dinakar-nayak-narasimha-murthy.jpeg) 60% 12%/cover no-repeat;filter:blur(3px) saturate(1.1);animation:heroKenBurns 28s ease-in-out infinite alternate;pointer-events:none}
+#home.hero::before{content:"";position:absolute;inset:-6%;z-index:-1;background:radial-gradient(ellipse 55% 60% at 72% 40%,rgba(143,211,255,.20),transparent 70%),radial-gradient(ellipse 45% 50% at 18% 75%,rgba(159,189,128,.14),transparent 70%),radial-gradient(ellipse 70% 70% at 50% 120%,rgba(60,90,140,.35),transparent 70%);filter:none;animation:heroKenBurns 28s ease-in-out infinite alternate;pointer-events:none}
 @keyframes heroKenBurns{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(-2%,-2%,0)}}
 @media (prefers-reduced-motion:reduce){#home.hero::before{animation:none}}
 
@@ -137,4 +137,47 @@ html, body { overflow-x: clip; }
 #nav-links a{padding:9px 14px;border-radius:999px;transition:background .3s,color .3s}
 #nav-links a[aria-current="location"]{background:#fff;color:#0b0b0b}
 #nav-links a:hover:not([aria-current="location"]){background:#ffffff1f}
+}
+
+/* ===== Readability layer (Dec 2026): no tiny or faint text ===== */
+/* Menu */
+#nav-links a{font-size:13px!important;letter-spacing:.02em!important}
+@media (min-width:1101px){#nav-links{background:rgba(230,238,248,.18)!important}#nav-links a{color:#e8eef3!important}#nav-links a[aria-current="location"]{color:#0b0b0b!important}}
+/* Small caps labels / eyebrows */
+.section-label,.hero-note span,.hero-note b,.hero-copy .mini,.hero-location,.hero-bottom span,.photo-index,.person-caption span,
+.project-kind,.project-number,.edu-top span,.education-extra-grid article>small,.timeline article small,.legacy-role,.timeline time,
+.achievement-static-main small,.achievement-static-index,.achievements-footer span,.achievements-kicker,.skills-bento-card small,
+.about-pillars article small,.build-steps article small,.card-copy>span,.visual>small,.story-card-main small,.story-corner,.story-counter b,
+.archive-eyebrow,.archive-count,.github-repos a>span,.github-note,.next-stats span,.approach-stats span,.start-panel small,
+.terminal-top span,.terminal-top b,.terminal-top small,#contactForm label,.ai-profile-copy small,.ai-profile-meta span,.about-ai-top span,
+.about-ai-message small,#about-ai-trigger small,#about-ai-trigger b,.periodic .element small,.story-step small,.story-hint,footer span,
+.command-hint,.command-hint b,#cinematic-loader small,.score small,.hero-proof span,.build-marquee span{font-size:11px!important;letter-spacing:.14em!important}
+.section-label{font-size:12px!important;color:#b9d7ea!important}
+/* Tags, pills, small buttons and links */
+.project-stack span,.inventory-pills span,.story-tags span,.experience-tags span,.skills-bento-card div span,.archive-pills a,.archive-pills span,
+.filters button,.about-ai-actions button,.social-links a,.project-link,.story-card-main a,.github-outline,.button,.line-link,#archive-open span,
+#contactForm button,.periodic .element span{font-size:12px!important;letter-spacing:.04em!important}
+.hero-proof b{font-size:13px!important}
+/* Small paragraphs */
+.project-record p,.showcase-detail,.achievement-static-main p,.skills-bento-card p,.about-pillars article span,.hero-copy .hero-detail,
+.archive-heading p,.archive-launch p,.skill-inventory-heading p,.skills-bento-heading p,.extra-heading p,.edu-copy,.education-extra-grid article p,
+section#certifications article p,.github-feature-grid>div>p,.github-repos a small,.social-links a small,.about-ai-message p,.form-success span{font-size:15px!important;line-height:1.6!important}
+.project-record p,.showcase-detail,.achievement-static-main p,.skills-bento-card p,.about-pillars article span,.edu-copy,section#certifications article p{color:#c4ccd2!important}
+/* Services as single rows on wider screens */
+@media (min-width:900px){
+.approach-services a{grid-template-columns:56px minmax(240px,1fr) 1.2fr 40px!important;grid-template-rows:auto!important;align-items:center;padding:22px 28px!important}
+.approach-services a span,.approach-services a b,.approach-services a i,.approach-services a em{grid-column:auto!important;grid-row:auto!important;margin:0!important;align-self:center!important}
+.approach-services a span{font-size:13px!important;color:#9fb3c2!important}
+.approach-services a em{justify-self:end}
+}
+.approach-services a i{color:#c9d1d7!important}
+/* More breathing room around new sections */
+.approach-services,.approach-impact,.approach-stats{margin-top:110px!important}
+.approach-cta{margin-top:70px!important}
+/* Hero text hierarchy and phone layout fixes */
+.hero-copy .sub{font-size:clamp(17px,1.35vw,20px)!important;line-height:1.5!important}
+.hero-copy .hero-detail{font-size:14px!important;line-height:1.65!important;color:#b8c3cb!important}
+@media(max-width:900px){
+.ai-profile-card{position:relative!important;inset:auto!important;margin:22px 6vw 26px!important;transform:none!important}
+.hero-proof{position:relative;z-index:2}
 }
